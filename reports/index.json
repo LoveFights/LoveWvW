@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261128-190524-f58w",
+      "title": "Phantasmagoric Soul",
+      "commanders": [
+        "Phantasmagoric Soul"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-11-29T00:05:24.000Z",
+      "dateEnd": "2026-11-29T01:31:51.997Z",
+      "dateLabel": "11/28/2026, 7:05:24 PM - 11/28/2026, 8:31:51 PM",
+      "url": "https://LoveFights.github.io/LoveWvW/?report=20261128-190524-f58w",
+      "publishedBy": "LoveFights",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 14,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 14
+      }
+    },
+    {
       "id": "20261127-183852-2kti",
       "title": "Phantasmagoric Soul",
       "commanders": [
