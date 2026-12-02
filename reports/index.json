@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261201-182727-icuq",
+      "title": "Phantasmagoric Soul",
+      "commanders": [
+        "Phantasmagoric Soul"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-01T23:27:27.000Z",
+      "dateEnd": "2026-12-02T00:49:47.778Z",
+      "dateLabel": "12/1/2026, 6:27:27 PM - 12/1/2026, 7:49:47 PM",
+      "url": "https://LoveFights.github.io/LoveWvW/?report=20261201-182727-icuq",
+      "publishedBy": "LoveFights",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 24,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 17
+      }
+    },
+    {
       "id": "20261130-190803-ppom",
       "title": "Abbadon Ironaxe",
       "commanders": [
