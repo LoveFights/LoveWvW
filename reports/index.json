@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261207-185751-rc1u",
+      "title": "Abbadon Ironaxe",
+      "commanders": [
+        "Abbadon Ironaxe"
+      ],
+      "guild": {
+        "id": "7A00948C-78D7-49B4-A585-4088599BB381",
+        "name": "Clan Omen",
+        "tag": "Omen"
+      },
+      "dateStart": "2026-12-07T23:57:51.000Z",
+      "dateEnd": "2026-12-08T01:06:55.908Z",
+      "dateLabel": "12/7/2026, 6:57:51 PM - 12/7/2026, 8:06:55 PM",
+      "url": "https://LoveFights.github.io/LoveWvW/?report=20261207-185751-rc1u",
+      "publishedBy": "LoveFights",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 29,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 24,
+        "avgEnemySize": 19
+      }
+    },
+    {
       "id": "20261206-190718-bz02",
       "title": "Phantasmagoric Soul",
       "commanders": [
