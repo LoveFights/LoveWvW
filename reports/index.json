@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261210-190342-7qks",
+      "title": "Prötectör Of Löve",
+      "commanders": [
+        "Prötectör Of Löve"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-11T00:03:42.000Z",
+      "dateEnd": "2026-12-11T01:29:04.007Z",
+      "dateLabel": "12/10/2026, 7:03:42 PM - 12/10/2026, 8:29:04 PM",
+      "url": "https://LoveFights.github.io/LoveWvW/?report=20261210-190342-7qks",
+      "publishedBy": "LoveFights",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 21,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 4,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 21,
+        "avgEnemySize": 12
+      }
+    },
+    {
       "id": "20261209-194603-6vnc",
       "title": "Empyrean Soul, Phantasmagoric Soul",
       "commanders": [
