@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261214-200521-rxiu",
+      "title": "Abbadon Ironaxe",
+      "commanders": [
+        "Abbadon Ironaxe"
+      ],
+      "guild": {
+        "id": "E2485652-8425-F111-BB1D-129A72F3745D",
+        "name": "Ironaxe Marauders",
+        "tag": "IAM"
+      },
+      "dateStart": "2026-12-15T01:05:21.000Z",
+      "dateEnd": "2026-12-15T01:56:45.454Z",
+      "dateLabel": "12/14/2026, 8:05:21 PM - 12/14/2026, 8:56:45 PM",
+      "url": "https://LoveFights.github.io/LoveWvW/?report=20261214-200521-rxiu",
+      "publishedBy": "LoveFights",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 17,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 9,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 8,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 20
+      }
+    },
+    {
       "id": "20261213-190406-d2lx",
       "title": "Phantasmagoric Soul",
       "commanders": [
