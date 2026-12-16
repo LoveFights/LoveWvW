@@ -9,6 +9,41 @@
   },
   "entries": [
     {
+      "id": "20261215-190146-txao",
+      "title": "Phantasmagoric Soul, Wrong Way Foo",
+      "commanders": [
+        "Phantasmagoric Soul",
+        "Wrong Way Foo"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-16T00:01:46.000Z",
+      "dateEnd": "2026-12-16T00:30:42.707Z",
+      "dateLabel": "12/15/2026, 7:01:46 PM - 12/15/2026, 7:30:42 PM",
+      "url": "https://LoveFights.github.io/LoveWvW/?report=20261215-190146-txao",
+      "publishedBy": "LoveFights",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 43,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 2,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 17
+      }
+    },
+    {
       "id": "20261214-200521-rxiu",
       "title": "Abbadon Ironaxe",
       "commanders": [
