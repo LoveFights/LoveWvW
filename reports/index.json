@@ -5,9 +5,43 @@
   "glassSurfaces": true,
   "generator": {
     "app": "axibridge",
-    "version": "3.35.0"
+    "version": "3.37.0"
   },
   "entries": [
+    {
+      "id": "20261227-190552-3b18",
+      "title": "Dawn Of Foo",
+      "commanders": [
+        "Dawn Of Foo"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-28T00:05:52.000Z",
+      "dateEnd": "2026-12-28T00:58:59.990Z",
+      "dateLabel": "12/27/2026, 7:05:52 PM - 12/27/2026, 7:58:59 PM",
+      "url": "https://LoveFights.github.io/LoveWvW/?report=20261227-190552-3b18",
+      "publishedBy": "LoveFights",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 14,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 12,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 14,
+        "avgEnemySize": 23
+      }
+    },
     {
       "id": "20261226-191632-r0ub",
       "title": "Empyrean Soul",
