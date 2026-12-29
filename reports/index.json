@@ -9,6 +9,47 @@
   },
   "entries": [
     {
+      "id": "20261228-183429-qz8s",
+      "title": "Abbadon Ironaxe, Dawn Of Foo, Wrong Way Foo",
+      "commanders": [
+        "Abbadon Ironaxe",
+        "Dawn Of Foo",
+        "Wrong Way Foo"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-28T23:34:29.000Z",
+      "dateEnd": "2026-12-29T00:46:32.488Z",
+      "dateLabel": "12/28/2026, 6:34:29 PM - 12/28/2026, 7:46:32 PM",
+      "url": "https://LoveFights.github.io/LoveWvW/?report=20261228-183429-qz8s",
+      "publishedBy": "LoveFights",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 10,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 9,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 7,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 16
+      }
+    },
+    {
       "id": "20261227-190552-3b18",
       "title": "Dawn Of Foo",
       "commanders": [
